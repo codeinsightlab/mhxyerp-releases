@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "releaseTag": "windows-v1.0.0",
+  "target": "windows-x86_64",
+  "feedSchema": 1,
+  "sourceTag": "windows-v1.0.0",
+  "sourceCommit": "2b8a8e215444b3580a669fdfb0607efe51586f10",
+  "builtAt": "2026-12-10T16:48:36+00:00",
+  "channel": "production",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.0.0/sanjie-erp-1.0.0-windows-x86_64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTBwWGhNOU45UDVHQTQzTzk2NnFsLzg3a05WdjczQkpURE0vVnVvU3JtbkVaRUQyYVNWK21MVEhsVFZ4VDZBdUZibElyU1JranUvVEo1SUVIZ0xzeHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIxMzEzCWZpbGU65LiJ55WM5o6M5p+cXzEuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMAo4czVtY3RITUhVcit3VFJ2KzRhblhrVzV0dkl2dnJPVWhxTEJSbUJsYkxPUjBKTlpsaDdYeU1Yc08ra1pOYTJURUo5amt5YWwvOGM4b2hnV2txTjlEQT09Cg=="
+    }
+  },
+  "packages": [
+    {
+      "os": "Windows",
+      "architecture": "x64",
+      "format": "exe",
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.0.0/sanjie-erp-1.0.0-windows-x86_64.exe",
+      "sha256": "b848c3f04d08462cd803c5a1bbff7aeb77d31948fcff2aa737b25b491b4aafe3",
+      "sizeBytes": 17674209,
+      "requirements": "Windows 10 或更高版本，WebView2",
+      "signing": {
+        "authenticode": "unsigned"
+      }
+    }
+  ],
+  "notes": "",
+  "assets": {
+    "sanjie-erp-1.0.0-windows-x86_64.exe": {
+      "sha256": "b848c3f04d08462cd803c5a1bbff7aeb77d31948fcff2aa737b25b491b4aafe3",
+      "sizeBytes": 17674209
+    },
+    "sanjie-erp-1.0.0-windows-x86_64.exe.sig": {
+      "sha256": "870db7d371ba04027e59155cf50169e0f9cd3f2cfa0cd69c672c84f0bbd8f3f2",
+      "sizeBytes": 444
+    }
+  },
+  "pub_date": "2026-12-10T16:51:12Z",
+  "releasedOn": "2026-12-11",
+  "approvedSHA256": "d09de33388df45c3e19bbcea2defe9183ce97c114e4d28528266756101e58744",
+  "history": []
+}
