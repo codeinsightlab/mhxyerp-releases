@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "releaseTag": "macos-v1.0.0",
+  "target": "darwin-aarch64",
+  "feedSchema": 1,
+  "sourceTag": "macos-v1.0.0",
+  "sourceCommit": "2b8a8e215444b3580a669fdfb0607efe51586f10",
+  "builtAt": "2026-12-10T16:36:14+00:00",
+  "channel": "production",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.0.0/sanjie-erp-1.0.0-darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTRjNDBNeERxRWx6Q3lYWjk0WjJ3OGM5NUUzdWtiZzBUb0hYWnJ6bVVoVmRta1R6eVl5WEI1emRoODd2Wmk2d3dQZ05xQ29Ibi9DdmpnaUliUlFieXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwNTcyCWZpbGU65LiJ55WM5o6M5p+cLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMApNTldBR1NvT3ZlVStSd1JYTTFxS0tKSkVpeGR4OVI5WHZyTUtQZUNHczdlZFlWek1uYnJqY1hCSURSTFRDVTJ2blYvT2JZcDNTNmVKd0ZUdnJQREJCdz09Cg=="
+    }
+  },
+  "packages": [
+    {
+      "os": "macOS",
+      "architecture": "arm64",
+      "format": "dmg",
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.0.0/sanjie-erp-1.0.0-darwin-aarch64.dmg",
+      "sha256": "23cda5d944ea8c3a0e195daaee35e0d3bd945e3ed889e702da3fe2113c98658d",
+      "sizeBytes": 20627842,
+      "requirements": "Apple 芯片 Mac",
+      "signing": {
+        "codeSignature": "ad-hoc",
+        "notarization": "not-notarized"
+      }
+    }
+  ],
+  "notes": "",
+  "assets": {
+    "sanjie-erp-1.0.0-darwin-aarch64.app.tar.gz": {
+      "sha256": "0949dfba8227247b9eb957bd4f159884b8375ba9214cb1fbaf99ea247be6f745",
+      "sizeBytes": 19417936
+    },
+    "sanjie-erp-1.0.0-darwin-aarch64.app.tar.gz.sig": {
+      "sha256": "791eed93ec3268a35548988589ea8eba4428b269fa8f435dd8a9d03881ce3594",
+      "sizeBytes": 432
+    },
+    "sanjie-erp-1.0.0-darwin-aarch64.dmg": {
+      "sha256": "23cda5d944ea8c3a0e195daaee35e0d3bd945e3ed889e702da3fe2113c98658d",
+      "sizeBytes": 20627842
+    }
+  },
+  "pub_date": "2026-12-10T16:40:01Z",
+  "releasedOn": "2026-12-11",
+  "approvedSHA256": "668b40aaadbe13b5a1a6fb74def0f50b439ec38bc8a28ff89032e215c7adb79e",
+  "history": []
+}
