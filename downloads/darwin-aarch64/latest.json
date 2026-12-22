@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "version": "1.1.0",
+  "releases": [
+    {
+      "target": "darwin-aarch64",
+      "releaseTag": "macos-v1.1.0",
+      "version": "1.1.0",
+      "releasedOn": "2026-12-22",
+      "packages": [
+        {
+          "os": "macOS",
+          "architecture": "arm64",
+          "format": "dmg",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.1.0/sanjie-erp-1.1.0-darwin-aarch64.dmg",
+          "sha256": "3e094c56f4adab12bccb50287964248eecfc5071acb49b1abb1ab2389e0f4ffa",
+          "sizeBytes": 29269578,
+          "requirements": "Apple 芯片 Mac",
+          "signing": {
+            "codeSignature": "ad-hoc",
+            "notarization": "not-notarized"
+          }
+        }
+      ],
+      "notes": "新增武器经营与打造、角色自定义素材和资料包导入导出，扩充药品与烹饪目录，支持启动时检查更新和双源下载。",
+      "mirror": {
+        "target": "darwin-aarch64",
+        "version": "1.1.0",
+        "releaseTag": "macos-v1.1.0",
+        "url": "https://gitee.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.1.0/sanjie-erp-1.1.0-darwin-aarch64.dmg",
+        "sha256": "3e094c56f4adab12bccb50287964248eecfc5071acb49b1abb1ab2389e0f4ffa",
+        "sizeBytes": 29269578
+      }
+    }
+  ]
+}
