@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0",
-  "releaseTag": "macos-v1.1.0",
+  "version": "1.2.1",
+  "releaseTag": "macos-v1.2.1",
   "target": "darwin-aarch64",
   "feedSchema": 1,
-  "sourceTag": "local-macos-v1.1.0",
-  "sourceCommit": "8823a28d733bf4373bbbda6eecc8a67014a4f438",
-  "builtAt": "2026-12-22T01:52:30+00:00",
+  "sourceTag": "local-macos-v1.2.1",
+  "sourceCommit": "2fb21b052ab3c251593aaceaa2b69f110822cfe7",
+  "builtAt": "2026-12-23T02:16:10+00:00",
   "channel": "production",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.1.0/sanjie-erp-1.1.0-darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTlJd1d0cEFCalo3enNKREU3L09CMFR6ZndyQnhRRjRNdWFueDJYcFQ0d0p3ajduMFdXQVF5NTMxOWYwSkRGNTA3bGMvYTlFc1JSRWtCNDE5TEZUVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MzQ3CWZpbGU65LiJ55WM5o6M5p+cLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjEuMApMcVNQekJ1dWlrNHhtVFh0Nit5YmNIdHV6VHg5M0FjSUVkczBGMXpvYXZFSGNrWVhuS1Z1Q0lyQlMrSDEyb0xJM2hTNWhhVGI4WHI1NWZoRkU0QTRCQT09Cg=="
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.1/sanjie-erp-1.2.1-darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTNubW5DeUoxeWxsYTBnbERFMmlMcHNDRVo1Z2hvSFlJU3R4aE11QTAzV1lsUU16bW0zbkFQNTY2MGFwbXJCcnJkalBNb3czaFVWWEszc0U1bCtEZHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkyMTY2CWZpbGU65LiJ55WM5o6M5p+cLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMQozbDdRb0dXek9sQVdMUlJhYmgzUUdGNmtvS2F4Rmg0STU2WGhpK0FxdkdvTVpwMmk2SEJzWDMrdTd3VVc5Z1lBWUs0Z0d5eUlMZEFDVXB0a2Q1eExBQT09Cg=="
     }
   },
   "packages": [
@@ -18,9 +18,9 @@
       "os": "macOS",
       "architecture": "arm64",
       "format": "dmg",
-      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.1.0/sanjie-erp-1.1.0-darwin-aarch64.dmg",
-      "sha256": "3e094c56f4adab12bccb50287964248eecfc5071acb49b1abb1ab2389e0f4ffa",
-      "sizeBytes": 29269578,
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.1/sanjie-erp-1.2.1-darwin-aarch64.dmg",
+      "sha256": "32bdb3a5fe84cb8749ce599080dc52b156e06f8eaa806b573c1c8a0d4b65d2e8",
+      "sizeBytes": 29791505,
       "requirements": "Apple 芯片 Mac",
       "signing": {
         "codeSignature": "ad-hoc",
@@ -30,23 +30,45 @@
   ],
   "notes": "",
   "assets": {
-    "sanjie-erp-1.1.0-darwin-aarch64.app.tar.gz": {
-      "sha256": "7ecf58502c4ae1699b3c2e26691b55be78e7fe09e499a430b81a86dd5f3e9af8",
-      "sizeBytes": 28022236
+    "sanjie-erp-1.2.1-darwin-aarch64.app.tar.gz": {
+      "sha256": "85cc5ce890f79bf3c35a100148305b45876989098d8d619bb7e3604877827b07",
+      "sizeBytes": 28539808
     },
-    "sanjie-erp-1.1.0-darwin-aarch64.app.tar.gz.sig": {
-      "sha256": "84bc2744baf37a2ba6a2d20ecb042039fe26b384e6fb8da40c1020f208fc2b60",
+    "sanjie-erp-1.2.1-darwin-aarch64.app.tar.gz.sig": {
+      "sha256": "cf2975bd1129066728b5ee90692540a4d9892d7660d72afa6a81fd94dc15ecf5",
       "sizeBytes": 432
     },
-    "sanjie-erp-1.1.0-darwin-aarch64.dmg": {
-      "sha256": "3e094c56f4adab12bccb50287964248eecfc5071acb49b1abb1ab2389e0f4ffa",
-      "sizeBytes": 29269578
+    "sanjie-erp-1.2.1-darwin-aarch64.dmg": {
+      "sha256": "32bdb3a5fe84cb8749ce599080dc52b156e06f8eaa806b573c1c8a0d4b65d2e8",
+      "sizeBytes": 29791505
     }
   },
-  "pub_date": "2026-12-22T02:24:49Z",
-  "releasedOn": "2026-12-22",
-  "approvedSHA256": "ee9629f43453f4030c1d635119092423fe3a46ac6816703c0ded713f97a1d9cd",
+  "pub_date": "2026-12-23T02:24:55Z",
+  "releasedOn": "2026-12-23",
+  "approvedSHA256": "93c76bfc4b43aa762205169076350f98bca9d97285ac4b9f8809b0411bb22a4f",
   "history": [
+    {
+      "version": "1.1.0",
+      "releaseTag": "macos-v1.1.0",
+      "target": "darwin-aarch64",
+      "releasedOn": "2026-12-22",
+      "packages": [
+        {
+          "os": "macOS",
+          "architecture": "arm64",
+          "format": "dmg",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.1.0/sanjie-erp-1.1.0-darwin-aarch64.dmg",
+          "sha256": "3e094c56f4adab12bccb50287964248eecfc5071acb49b1abb1ab2389e0f4ffa",
+          "sizeBytes": 29269578,
+          "requirements": "Apple 芯片 Mac",
+          "signing": {
+            "codeSignature": "ad-hoc",
+            "notarization": "not-notarized"
+          }
+        }
+      ],
+      "notes": ""
+    },
     {
       "version": "1.0.0",
       "releaseTag": "macos-v1.0.0",
