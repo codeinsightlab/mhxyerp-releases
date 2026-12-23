@@ -1,16 +1,16 @@
 {
-  "version": "1.1.0",
-  "releaseTag": "windows-v1.1.0",
+  "version": "1.2.2",
+  "releaseTag": "windows-v1.2.2",
   "target": "windows-x86_64",
   "feedSchema": 1,
-  "sourceTag": "local-windows-v1.1.0",
-  "sourceCommit": "3763fcb0854a585a9be079daab9cb47a219f6816",
-  "builtAt": "2026-12-21T08:09:01+00:00",
+  "sourceTag": "windows-v1.2.2",
+  "sourceCommit": "3b61f4e61c663d0174c4826827fc7f8b7a301c08",
+  "builtAt": "2026-12-23T04:16:47+00:00",
   "channel": "production",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.1.0/sanjie-erp-1.1.0-windows-x86_64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTRsaGpOeDRLUk9TekhNUkVocXFHVmhRU0VWR09wc3R0b2VyVWFLM2xVdWNtNFBqak96WEhKeEhQaWw4ZXNNZy8yWVAvYWVqQ2IzdFhPS2dDWXB4dUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQwNTM5CWZpbGU65LiJ55WM5o6M5p+cXzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApzR2ExZWZJMEF6MC9lWHVlNGVzS0VtSkl6b3VZVHo4QVVGeXlvU3duR09JMW1xeG9jRE9WaWl2dFNzUWZtY29reU12TzIzK0xDZVhZWTNmdENVMG9CZz09Cg=="
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.2.2/sanjie-erp-1.2.2-windows-x86_64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaXdORjdkTUZLTTArSTdyUm9qeW11NngwVHY2YWFzNXpvaktRSmNWN0V6UnptMWpuTk5aUDVDRWJwVUhuQXF2cnhIMjJlSk1zVTdvL0xacnFmR2JnZS9qelVXM0tsVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk5Mzk4CWZpbGU65LiJ55WM5o6M5p+cXzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpkUHJGS3NmVlA4MDJUVWc0dk4vV3VQcUllN1FmeWtVS3VsdFg4YkFVbXRLTFhjd1hkZUtPb09uQmh4U3N6ZEhCV3dGSnNKckgzUTJrL2VtVDY2M3BBdz09Cg=="
     }
   },
   "packages": [
@@ -18,9 +18,9 @@
       "os": "Windows",
       "architecture": "x64",
       "format": "exe",
-      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.1.0/sanjie-erp-1.1.0-windows-x86_64.exe",
-      "sha256": "e22d5821144cfbb55cb6c8adecd9f25b9a839c02f8e772ca6a7769006e64ee65",
-      "sizeBytes": 26416648,
+      "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.2.2/sanjie-erp-1.2.2-windows-x86_64.exe",
+      "sha256": "0e3b55d1e039a6c9e3ad2020c69bbebc517f651ca65ca3853ff2a6986b882028",
+      "sizeBytes": 26958851,
       "requirements": "Windows 10 或更高版本，WebView2",
       "signing": {
         "authenticode": "unsigned"
@@ -29,19 +29,40 @@
   ],
   "notes": "",
   "assets": {
-    "sanjie-erp-1.1.0-windows-x86_64.exe": {
-      "sha256": "e22d5821144cfbb55cb6c8adecd9f25b9a839c02f8e772ca6a7769006e64ee65",
-      "sizeBytes": 26416648
+    "sanjie-erp-1.2.2-windows-x86_64.exe": {
+      "sha256": "0e3b55d1e039a6c9e3ad2020c69bbebc517f651ca65ca3853ff2a6986b882028",
+      "sizeBytes": 26958851
     },
-    "sanjie-erp-1.1.0-windows-x86_64.exe.sig": {
-      "sha256": "3dd2686edbc9e5715f0b14e0558ab1d81ad153391816b1c5a74a482cce7c6923",
+    "sanjie-erp-1.2.2-windows-x86_64.exe.sig": {
+      "sha256": "4fe5c2c3acb253804c3c8d0428e5c7621119c99ce64b3b9d903c0ce97bcba0a4",
       "sizeBytes": 444
     }
   },
-  "pub_date": "2026-12-21T08:23:31Z",
-  "releasedOn": "2026-12-21",
-  "approvedSHA256": "92ff6405ecc1d14668677439bca9b4793c8307fd443bd7b2965f7767be0efdf5",
+  "pub_date": "2026-12-23T04:39:25Z",
+  "releasedOn": "2026-12-23",
+  "approvedSHA256": "f9183c8225185482c3ec0b1389722e554028f1dc4396ec069d4720974b106c92",
   "history": [
+    {
+      "version": "1.1.0",
+      "releaseTag": "windows-v1.1.0",
+      "target": "windows-x86_64",
+      "releasedOn": "2026-12-21",
+      "packages": [
+        {
+          "os": "Windows",
+          "architecture": "x64",
+          "format": "exe",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.1.0/sanjie-erp-1.1.0-windows-x86_64.exe",
+          "sha256": "e22d5821144cfbb55cb6c8adecd9f25b9a839c02f8e772ca6a7769006e64ee65",
+          "sizeBytes": 26416648,
+          "requirements": "Windows 10 或更高版本，WebView2",
+          "signing": {
+            "authenticode": "unsigned"
+          }
+        }
+      ],
+      "notes": ""
+    },
     {
       "version": "1.0.0",
       "releaseTag": "windows-v1.0.0",
