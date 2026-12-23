@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "version": "1.1.0",
+  "version": "1.2.1",
   "releases": [
+    {
+      "target": "darwin-aarch64",
+      "releaseTag": "macos-v1.2.1",
+      "version": "1.2.1",
+      "releasedOn": "2026-12-23",
+      "packages": [
+        {
+          "os": "macOS",
+          "architecture": "arm64",
+          "format": "dmg",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.1/sanjie-erp-1.2.1-darwin-aarch64.dmg",
+          "sha256": "32bdb3a5fe84cb8749ce599080dc52b156e06f8eaa806b573c1c8a0d4b65d2e8",
+          "sizeBytes": 29791505,
+          "requirements": "Apple 芯片 Mac",
+          "signing": {
+            "codeSignature": "ad-hoc",
+            "notarization": "not-notarized"
+          }
+        }
+      ],
+      "notes": "新增防具、灵饰打造和批量销售出库，优化摆摊截图校对、库存经营详情及月结资产对账，支持订正合成服务费。",
+      "mirror": {
+        "target": "darwin-aarch64",
+        "version": "1.2.1",
+        "releaseTag": "macos-v1.2.1",
+        "url": "https://gitee.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.1/sanjie-erp-1.2.1-darwin-aarch64.dmg",
+        "sha256": "32bdb3a5fe84cb8749ce599080dc52b156e06f8eaa806b573c1c8a0d4b65d2e8",
+        "sizeBytes": 29791505
+      }
+    },
     {
       "target": "darwin-aarch64",
       "releaseTag": "macos-v1.1.0",
