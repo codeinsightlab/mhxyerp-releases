@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "version": "1.2.2",
+  "releases": [
+    {
+      "target": "windows-x86_64",
+      "releaseTag": "windows-v1.2.2",
+      "version": "1.2.2",
+      "releasedOn": "2026-12-23",
+      "packages": [
+        {
+          "os": "Windows",
+          "architecture": "x64",
+          "format": "exe",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.2.2/sanjie-erp-1.2.2-windows-x86_64.exe",
+          "sha256": "0e3b55d1e039a6c9e3ad2020c69bbebc517f651ca65ca3853ff2a6986b882028",
+          "sizeBytes": 26958851,
+          "requirements": "Windows 10 或更高版本，WebView2",
+          "signing": {
+            "authenticode": "unsigned"
+          }
+        }
+      ],
+      "notes": "支持批量销售出库和商品经营详情，优化摆摊截图校对、库存查询和装备造型展示。",
+      "mirror": {
+        "target": "windows-x86_64",
+        "version": "1.2.2",
+        "releaseTag": "windows-v1.2.2",
+        "url": "https://gitee.com/codeinsightlab/mhxyerp-releases/releases/download/windows-v1.2.2/sanjie-erp-1.2.2-windows-x86_64.exe",
+        "sha256": "0e3b55d1e039a6c9e3ad2020c69bbebc517f651ca65ca3853ff2a6986b882028",
+        "sizeBytes": 26958851
+      }
+    }
+  ]
+}
