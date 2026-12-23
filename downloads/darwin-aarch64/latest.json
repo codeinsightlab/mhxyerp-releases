@@ -1,7 +1,37 @@
 {
   "schema": 1,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "releases": [
+    {
+      "target": "darwin-aarch64",
+      "releaseTag": "macos-v1.2.2",
+      "version": "1.2.2",
+      "releasedOn": "2026-12-23",
+      "packages": [
+        {
+          "os": "macOS",
+          "architecture": "arm64",
+          "format": "dmg",
+          "url": "https://github.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.2/sanjie-erp-1.2.2-darwin-aarch64.dmg",
+          "sha256": "c43e647240bbf9c9e8f74a003812216807725f7f437a15e9fcf522aac77c7bc4",
+          "sizeBytes": 29788992,
+          "requirements": "Apple 芯片 Mac",
+          "signing": {
+            "codeSignature": "ad-hoc",
+            "notarization": "not-notarized"
+          }
+        }
+      ],
+      "notes": "首页和库存优先显示装备的具体名称，保留类型与等级信息，调整物品鉴览图框和名称间距。",
+      "mirror": {
+        "target": "darwin-aarch64",
+        "version": "1.2.2",
+        "releaseTag": "macos-v1.2.2",
+        "url": "https://gitee.com/codeinsightlab/mhxyerp-releases/releases/download/macos-v1.2.2/sanjie-erp-1.2.2-darwin-aarch64.dmg",
+        "sha256": "c43e647240bbf9c9e8f74a003812216807725f7f437a15e9fcf522aac77c7bc4",
+        "sizeBytes": 29788992
+      }
+    },
     {
       "target": "darwin-aarch64",
       "releaseTag": "macos-v1.2.1",
